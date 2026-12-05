@@ -1,0 +1,22 @@
+{
+  "layout": "cocoato-v11",
+  "sections": {
+    "home": {
+      "type": "cocoato-v11",
+      "settings": {
+        "p_1": "oily-foam-cleanser",
+        "p_2": "oily-toner",
+        "p_3": "oily-serum",
+        "p_4": "oily-gel-moisturizer",
+        "p_5": "dry-milky-cleanser",
+        "p_6": "dry-toner",
+        "p_7": "dry-serum",
+        "p_8": "dry-cream-moisturizer",
+        "whatsapp_number": "201554611185"
+      }
+    }
+  },
+  "order": [
+    "home"
+  ]
+}
